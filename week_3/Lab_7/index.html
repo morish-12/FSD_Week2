@@ -1,0 +1,158 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Text and Font Properties</title>
+
+    <!-- Google Font Integration -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
+    rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f2f5f9;
+            margin: 30px;
+            line-height: 1.7;
+        }
+
+        h1 {
+            font-family: Georgia, serif;
+            font-size: 36px;
+            font-weight: bold;
+            color: darkblue;
+            text-align: center;
+            text-transform: uppercase;
+        }
+
+        h2 {
+            font-family: Arial, sans-serif;
+            font-size: 26px;
+            font-weight: 600;
+            color: darkgreen;
+        }
+
+        .normal {
+            font-size: 18px;
+            font-weight: normal;
+            font-style: normal;
+        }
+
+        .bold {
+            font-weight: bold;
+        }
+
+        .italic {
+            font-style: italic;
+        }
+
+        .decoration {
+            text-decoration: underline;
+            color: red;
+        }
+
+        .transform {
+            text-transform: uppercase;
+        }
+
+        .spacing {
+            letter-spacing: 4px;
+            color: purple;
+        }
+
+        .word {
+            word-spacing: 12px;
+            color: brown;
+        }
+
+        .center {
+            text-align: center;
+        }
+
+        .right {
+            text-align: right;
+        }
+
+        .custom {
+            font-family: 'Poppins', sans-serif;
+            font-size: 22px;
+            font-weight: 600;
+            color: darkorange;
+        }
+
+        .box {
+            background-color: white;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Text and Font Properties</h1>
+
+    <div class="box">
+        <h2>1. Font Family and Font Size</h2>
+        <p class="normal">
+            This paragraph demonstrates font family and font size.
+        </p>
+        <p style="font-family: Georgia; font-size: 24px;">
+            This text uses Georgia font with 24px size.
+        </p>
+    </div>
+
+    <div class="box">
+        <h2>2. Font Weight and Font Style</h2>
+        <p class="bold">This text is bold.</p>
+        <p class="italic">This text is italic.</p>
+        <p style="font-weight: 700;">This text has font weight 700.</p>
+    </div>
+
+    <div class="box">
+        <h2>3. Text Alignment</h2>
+        <p class="center">This text is center aligned.</p>
+        <p class="right">This text is right aligned.</p>
+        <p>This text is left aligned by default.</p>
+    </div>
+
+    <div class="box">
+        <h2>4. Text Decoration</h2>
+        <p class="decoration">
+            This text is underlined.
+        </p>
+        <p style="text-decoration: line-through;">
+            This text has a line through it.
+        </p>
+        <p style="text-decoration: overline;">
+            This text has an overline.
+        </p>
+    </div>
+
+    <div class="box">
+        <h2>5. Text Transform</h2>
+        <p class="transform">This text is converted to uppercase.</p>
+        <p style="text-transform: lowercase;">
+            THIS TEXT IS LOWERCASE.
+        </p>
+        <p style="text-transform: capitalize;">
+            this text is capitalized.
+        </p>
+    </div>
+
+    <div class="box">
+        <h2>6. Letter Spacing and Word Spacing</h2>
+        <p class="spacing">LETTER SPACING EXAMPLE</p>
+        <p class="word">This paragraph demonstrates word spacing.</p>
+    </div>
+
+    <div class="box">
+        <h2>7. Google Fonts</h2>
+        <p class="custom">
+            Welcome to CSS Typography using Google Fonts!
+        </p>
+    </div>
+
+</body>
+</html>

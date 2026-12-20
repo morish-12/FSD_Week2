@@ -1,0 +1,43 @@
+
+p {
+    color: blue;
+    font-size: 18px;
+}
+
+#special {
+    background-color: lightyellow;
+    border: 2px solid orange;
+    padding: 15px;
+    margin: 15px 0;
+}
+
+.highlight {
+    color: green;
+    font-weight: bold;
+}
+
+a[href*="http"] {
+    color: red;
+    text-decoration: none;
+}
+
+a:hover {
+    color: purple;
+    text-decoration: underline;
+}
+
+p::first-letter {
+    font-size: 30px;
+    color: red;
+    font-weight: bold;
+}
+
+li:nth-child(even) {
+    background-color: lightblue;
+    padding: 8px;
+}
+
+h2::before {
+    content: "©";
+    color: orange;
+}
